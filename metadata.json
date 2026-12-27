@@ -1,0 +1,6 @@
+{
+  "name": "AndroidWP Push Studio",
+  "description": "سازنده و تولیدکننده افزونه حرفه‌ای پوش نوتیفیکیشن وردپرس برای اپلیکیشن اندروید با پشتیبانی از FCM HTTP v1 و REST API",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

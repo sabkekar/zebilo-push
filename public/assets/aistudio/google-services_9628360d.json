@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "852212968133",
+    "project_id": "zebilo",
+    "storage_bucket": "zebilo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:852212968133:android:4cfcff9ff93b9144119eac",
+        "android_client_info": {
+          "package_name": "ir.zabilo.shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUIbb_Yp-R-Zg9AonCvIKFjmZ5O0UVyrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
